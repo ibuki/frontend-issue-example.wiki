@@ -18,7 +18,7 @@
 - 実施する際、作業の様子を見たいので、可能であれば全画面を共有して作業してもらいたい。
 - 難しければ、ブラウザだけも共有してもらえるとありがたい。
 
-#### サンプル Issue
+#### サンプル Issueと報告の例
 https://github.com/ibuki/frontend-issue-example/issues?q=is%3Aissue+is%3Aclosed
 
 報告の例
