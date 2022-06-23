@@ -29,7 +29,7 @@ https://github.com/ibuki/frontend-issue-example/issues?q=is%3Aissue+is%3Aclosed
     - IDから所属を対応付けて表示するようにする。所属IDと所属名の対応表を用意してもらえるか？
 ```
 
-### テストサイト
+### テストを行うページ
 
-Webサイト: https://frontend-issue-example.ibuki.me/
-Issues: https://github.com/ibuki/frontend-issue-example/issues
+- Webサイト: https://frontend-issue-example.ibuki.me/
+- Issues: https://github.com/ibuki/frontend-issue-example/issues
